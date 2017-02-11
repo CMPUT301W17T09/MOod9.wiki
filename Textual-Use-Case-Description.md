@@ -2,10 +2,10 @@ This is the textual Use Case description for our app!!! FUN
 
 # 1. Use case 1:
 ## User views personal mood history list.
-### + Mood history is a database containing mood events
-### + Mood event is a class with different attributes
-### + Ability to sort, filter mood history list with different attributes and keywords
-### + Ability to see a map of the filtered list of mood history
+Mood history is a database containing mood events
+Mood event is a class with different attributes
+Ability to sort, filter mood history list with different attributes and keywords
+Ability to see a map of the filtered list of mood history
 
 # 2. Use case 2:
 ## User views and follows other participant most recent mood event
