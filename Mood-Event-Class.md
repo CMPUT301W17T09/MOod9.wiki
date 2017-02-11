@@ -1,4 +1,4 @@
-# This outlines all the attributes necessary in the Mood event class
+## This outlines all the attributes necessary in the Mood event class
 1. Current Date Time (required)
 2. Emotional State (required) , REQUIRED emoticons, colors
   * anger 
