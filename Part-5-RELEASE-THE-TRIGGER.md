@@ -1,1 +1,0 @@
-Crop and compress image to 65kb or less (jpeg 50% compression)
