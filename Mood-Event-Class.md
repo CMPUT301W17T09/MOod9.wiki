@@ -10,12 +10,11 @@
   * shame
   * surprise
 3. Trigger (optional)
+  * Textual description (No more than 20 characters or 3 words)
+  * A photograph (< 65536 bytes)
 4. Social Situation, ENUM (optional)
   * alone
   * with one other person
   * with 2 or more people
   * with a crowd
 5. Location (optional), ASK if participant want to include their location (GOOGLE MAP?)
-6. Reason (Optional)
-  * Textual description (No more than 20 characters or 3 words)
-  * A photograph (< 65536 bytes)
