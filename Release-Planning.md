@@ -11,4 +11,8 @@
       + Emoticon and Color Representation of emotion displayed.
 3. Delete mood event (Offline / Online)
 4. View mood history list, sort or filtered (Offline / Online)
+  * Offline data implementation storing one page of universal mood history.
+  * Newly added mood events would be stored at the top of a stack so that when 
+      it is concatenated to the online database it doesn't override any data.
 5. View map of mood list (Online)
+  * View Implemented with search view and filterable implementation
