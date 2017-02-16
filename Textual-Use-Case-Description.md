@@ -5,7 +5,7 @@ This is the textual Use Case description for our app!!! FUN
 1. Mood history is a database containing mood events.
 2. Mood event is a class with different attributes.
 3. Ability to sort, filter mood history list with different attributes and keywords.
-4. Ability to see a map of the filtered list of mood history.
+4. Ability to see a map of the filtered/unfiltered list of mood history.
 
 # 2. Use case 2:
 ## User views and follows other participant most recent mood event
