@@ -6,14 +6,14 @@ A user is the agent using the I/O of the app. Each user has a unique user ID det
 **Mood**
 
 A mood is an object representation of one of the following emotions
-->anger
-->confusion
-->disgust
-->fear
-->happiness
-->sadness
-->shame
-->surprise
+* anger
+* confusion
+* disgust
+* fear
+* happiness
+* sadness
+* shame
+* surprise
 A user HAS to choose one of the following moods upon choosing to create a mood event.  
 
 
