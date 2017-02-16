@@ -1,4 +1,3 @@
-### **PART 4 THE TRIGGERING**
 ###**0. Create the MOod Event Class**
 
 ###**1. Add MOod event (Offline / Online)**
