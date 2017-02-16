@@ -1,4 +1,3 @@
-# Part 4 Release (Detailed From User Class Page)
 ###**0. Create the MOod Event Class**
 
 ###**1. Add MOod event (Offline / Online)**
