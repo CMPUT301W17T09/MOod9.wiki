@@ -14,6 +14,7 @@ A mood is an object representation of one of the following emotions
 * sadness
 * shame
 * surprise
+
 A user HAS to choose one of the following moods upon choosing to create a mood event.  
 
 
