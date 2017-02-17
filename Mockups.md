@@ -7,10 +7,16 @@ It includes the logo, appname
 As well it provides you a text box to enter your username as well as a button to continue.
 
 ![2.1-Screen1](https://github.com/CMPUT301W17T09/MOod9/blob/master/doc/mockup/2.1-Screen%201.png)
-# 2.1-Screen1
+![2.2-Following](https://github.com/CMPUT301W17T09/MOod9/blob/master/doc/mockup/2.2-Following.png)
+![2.3-YourMoods](https://github.com/CMPUT301W17T09/MOod9/blob/master/doc/mockup/2.3-YourMoods.png)
 
-This is the main activity of the app. It provides you a list of moods 
-that you can view.
+The past three mockups are the different feeds.
+
+The universal feed shows you all the latest moods.
+
+The following feed shows you the latest moods of those you are following.
+
+The personal feed shows you all your moods.
 
 It also provides a button to filter those moods and a button to create a
 mood event
