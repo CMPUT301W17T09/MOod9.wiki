@@ -6,4 +6,4 @@
 | Pre-condition | User logs in, or chooses Universal Feeds View | 
 | Post-condition | User views a list of Universal Feeds | 
 | Basic Flow | User starts up application. Application displays login splash screen. User enters username to log in. Application moves from login splash screen to main universal feed view. | 
-| Related Artifacts | Use Case 7: Filtering and Sorting | 
+| Related Artifacts | Use Case 7: Filtering and Sorting / Use Case 1: Log In | 
