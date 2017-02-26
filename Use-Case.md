@@ -144,11 +144,7 @@
 | Use Case Name        |     Sorting and Filtering of Views                                                        |  
 |----------------------|:------------------------------------------------------------------------------------------|
 | Participating Actors | Current User                                                                              | 
-| Goal                 | Filter and sort current view feed based on these criterias: <br/>
-                            + Sorted by DateTime reverse chronological order (most recent first) <br/> 
-                            + Filtered by most recent week <br/>
-                            + Filtered by emotional state <br/>
-                            + Filtered by keywords in trigger attribute of an event                                | 
+| Goal                 | Filter and sort current view feed based on these criterias: <br/>Sorted by DateTime reverse chronological order (most recent first) <br/> Filtered by most recent week <br/>Filtered by emotional state <br/>Filtered by keywords in trigger attribute of an event| 
 | Trigger              | User clicks on search button at top of feed                                               | 
 | Pre-condition        | User is on a view feed                                                                    | 
 | Post-condition       | User views a list of filtered/sorted feeds from whichever view they are on                | 
