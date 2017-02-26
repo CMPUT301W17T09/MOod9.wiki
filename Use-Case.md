@@ -1,19 +1,12 @@
-## Use Case 1
-
 | Use Case Name        |      OFFLINE / ONLINE usage                                               |  
 |----------------------|:--------------------------------------------------------------------------|
 | Participating Actors | User                                                                      | 
 | Goal                 | User can perform any operations both online or offline                    | 
 | Trigger              | User use the app with or without Internet connection                      | 
 | Pre-condition        | User has app                                                              | 
-| Post-condition       | If OFFLINE, the information are saved to local JSON files, 
-                        <br/> then synchronized to database (ElasticSearch) when online. 
-                        <br/> If ONLINE, perform the operations as normal                               | 
-| Basic Flow           | User logs in, either OFFLINE or ONLINE. 
-                        <br/> User can perform any operations on the app. 
-                        <br/> EXCEPT user cannot register OFFLINE                                       |   
+| Post-condition       | If OFFLINE, the information are saved to local JSON files, </br> then synchronized to database (ElasticSearch) when online. </br> If ONLINE, perform the operations as normal                          | 
+| Basic Flow           | User logs in, either OFFLINE or ONLINE. </br> User can perform any operations on the app. </br> EXCEPT user cannot register OFFLINE                                  |   
 | Related Artifacts    |                                                                           | 
-
 
 ## Use Case 2
 
