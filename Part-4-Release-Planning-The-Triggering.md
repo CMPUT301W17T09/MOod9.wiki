@@ -23,7 +23,7 @@
 ### **Use Case 7: Delete to Personal List:**
 * Implementing Delete mechanism of a MOod event object in a MOod event list
 
-### **Use Case 8: Personal View Feeds: **
+### **Use Case 8: Personal View Feeds:**
 * Implementing a List View of Personal MOod event 
 
 
