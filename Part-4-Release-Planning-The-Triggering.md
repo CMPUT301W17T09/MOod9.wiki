@@ -1,22 +1,32 @@
-###**0. Create the MOod Event Class**
+### **Use Case 1. OFFLINE / ONLINE edit:**
+* Save username locally in JSON Format 
+* Save changes locally in JSON Format
+* POST to ElasticSearch URL when ONLINE
 
-###**1. Add MOod event (Offline / Online)**
-  * Implement the Main Activity with Add New MOod Event Button listener.
-  * Create Emotion Class
-      + Would enclose data received from Emotion Resource file
+### **Use Case 2. User Register Profile:**
+* User can register with a unique username
+* Maintain a central list of usernames to ensure uniqueness constraint
 
-###**2. Edit MOod event (Offline / Online)**
-  * Implement detail view expandable from MOod Event list
-      + Details: Emotional State, Trigger (optional), 
-         Social Situation (optional), Location (optional), Reason (optional)
-      + Emoticon and Color Representation of emotion displayed.
+### **Use Case 3. User Log In View:**
+* User Log In with already registered username
 
-###**3. Delete MOod event (Offline / Online)**
+### **Use Case 4. MOod event class:**
+* Implements the MOod event class with appropriate attributes
+* Unit Test
 
-###**4. View MOod history list, sort or filtered (Offline / Online)**
-  * Offline data implementation storing one page of universal MOod history.
-  * Newly added MOod events would be stored at the top of a stack so that when 
-      it is concatenated to the online database it doesn't override any data.
+### **Use Case 5. Detail View of a MOod Event Object:**
+* Implement a detail view so user can view all the details of a MOod event object
 
-###**5. View map of MOod list (Online)**
-  * View Implemented with search view and filterable implementation
+### **Use Case 6. Add/Edit to Personal List:**
+* Implementing Add/Edit mechanism of a MOod event object in a MOod event list
+
+### **Use Case 7: Delete to Personal List:**
+* Implementing Delete mechanism of a MOod event object in a MOod event list
+
+### **Use Case 8: Personal View Feeds: **
+* Implementing a List View of Personal MOod event 
+
+
+
+
+
