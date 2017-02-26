@@ -11,6 +11,7 @@
 * User Log In with already registered username
 
 ### **Use Case 4. MOod event class:**
+* MOST IMPORTANT
 * Implements the MOod event class with appropriate attributes
 * Unit Test
 
