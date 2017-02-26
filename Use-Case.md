@@ -6,9 +6,9 @@
 | Goal                 | User can perform any operations both online or offline                    | 
 | Trigger              | User use the app with or without Internet connection                      | 
 | Pre-condition        | User has app                                                              | 
-| Post-condition       | If OFFLINE, the information are saved to local JSON files,
+| Post-condition       | If OFFLINE, the information are saved to local JSON files, <br/>
                             then synchronized to database (ElasticSearch) when online. <br/>
-                         If ONLINE, perform the operations as normal                               | 
+                         If ONLINE, perform the operations as normal <br/>                         | 
 | Basic Flow           | User logs in, either OFFLINE or ONLINE. <br/>
                          User can perform any operations on the app. <br/>
                          EXCEPT user cannot register OFFLINE                                       |   
@@ -56,14 +56,14 @@
 | Pre-condition        | User sees Add/Edit view                                                    | 
 | Post-condition       | User views a list of Universal Feeds                                       | 
 | Basic Flow           | In Add/Edit view, the attributes to enter are: <br/>
-                            + Date and time (Required)
-                            + Emotional states (Required): Enum(anger, confusion, disgust, fear, 
-                                happiness, sadness, shame, and surprise). Each emotional 
+                            + Date and time (Required) <br/>
+                            + Emotional states (Required): Enum(anger, confusion, disgust, fear, <br/>
+                                happiness, sadness, shame, and surprise). Each emotional <br/>
                                 states has their own emoticons and colors <br/>
                             + Trigger (Optional, String, 20 characters) <br/>
-                            + Social Situation (Optional): Enum(alone, with one other person,
+                            + Social Situation (Optional): Enum(alone, with one other person, <br/>
                                                                 with two or more, with a crowd) <br/>
-                            + Image (Optional): can upload an image.
+                            + Image (Optional): can upload an image. <br/>
                                 For Admin, image size is restricted to 65536 bytes <br/>
                             + Location (Optional)                                                   |        
 | Related Artifacts    |                                                                            | 
@@ -78,7 +78,7 @@
 | Pre-condition        | User views a list of MOod event                                            | 
 | Post-condition       | User sees the Detail View of the chosen MOod event                         | 
 | Basic Flow           | User sees list of MOod events, and pick an arbitrary one to view detail.   | 
-| Related Artifacts    | Use Case 1: OFFLINE/ONLINE usage    
+| Related Artifacts    | Use Case 1: OFFLINE/ONLINE usage    <br/>
                          Use Case 4: Show the attributes of a MOod event                            | 
  
 
@@ -89,12 +89,12 @@
 | Participating Actors | User                                                                                 | 
 | Goal                 | Add/ Edit to MOod List                                                               | 
 | Trigger              | User select Add / Edit Option                                                        | 
-| Pre-condition        | User logs in and select Personal Feeds View                                                                     | 
+| Pre-condition        | User logs in and select Personal Feeds View                                          |                           | 
 | Post-condition       | MOod event is added, or deleted, reuse View since they serve the same functionality  | 
 | Basic Flow           | User goes to Personal View. <br/>
                          User has option to Add / Edit  Mood event from a list.<br/> 
                          User enters the appropriate information and the view reflects the change immediately.| 
-| Related Artifacts    | Use Case 1 OFFLINE / ONLINE usage 
+| Related Artifacts    | Use Case 1 OFFLINE / ONLINE usage  <br/>
                          Use Case 4 Have to enter defined MOod event attributes <br/>
                          Use Case 8 View Personal MOod history list <br/>                                     | 
 
@@ -111,7 +111,7 @@
 | Basic Flow           | User goes to Personal View. <br/>
                          User has option to Delete Mood event from a list.<br/> 
                          Chosen MOod event is removed from list                                               | 
-| Related Artifacts    | Use Case 1 OFFLINE / ONLINE usage
+| Related Artifacts    | Use Case 1 OFFLINE / ONLINE usage <br/>
                          Use Case 8 View Personal MOod history list                                           | 
                          
 
@@ -125,7 +125,7 @@
 | Pre-condition        | User has account and logs in                                               | 
 | Post-condition       | User views a list of personal MOod event, Personal view is served          | 
 | Basic Flow           | User opens sidebar and selects ‘Personal’.<br/> 
-                         Application filters Mood Event feed to display only Mood 
+                         Application filters Mood Event feed to display only Mood <br/>
                             events made by user in the past.<br/> 
                          User has option to tap on a MOod event to view its details. <br/>
                          User has option to filter the events.<br/> 
@@ -134,8 +134,8 @@
                          Use Case 3: Log In <br/>
                          Use Case 5: Detail View of a MOod event <br/>
                          Use Case 6: Add/Edit View <br/> 
-                         Use Case 7: Delete View
-                         Use Case 12: Sorting and Filtering
+                         Use Case 7: Delete View <br/>
+                         Use Case 12: Sorting and Filtering <br/>
                          Use Case 13: Map View of a list of MOod events                             | 
 
 
@@ -152,7 +152,7 @@
                          Application moves from login screen to main universal feed view. <br/>
                          User has option to tap on a MOod event to view its details. <br/>
                          User has option to filter the events. <br/>
-                         User has option to open Map View to view locations of universal MOod 
+                         User has option to open Map View to view locations of universal MOod  <br/>
                             events automatically filtered to the nearest 5km.                       | 
 | Related Artifacts    | Use Case 3: Log In <br/>
                          Use Case 4: Detail View of a MOod event <br/>
@@ -173,9 +173,9 @@
                          User 1 clicks on the follow button beside the name of the user who made the mood event. <br/>
                          Application processes this and update’s user 1’s setting page with the follow request 
                             sent pending status. <br/>
-                         Application notifies user 2 that they have received a follow request and updates 
+                         Application notifies user 2 that they have received a follow request and updates <br/>
                             their settings page with the accept follow request prompt. <br/>
-                         User 2 receives arrives on the settings page and clicks accept 
+                         User 2 receives arrives on the settings page and clicks accept <br/>
                             to accept the follow request. <br/>
                          User 1 is now added to user 2’s followers list and user 2 is now added to user 1’s followed list.| 
 | Related Artifacts    | User Case 9: Universal View to view other user MOod events and choose which one to follow <br/>  |                                                      |  
@@ -198,8 +198,7 @@
                          Use Case 4: Detail View of a MOod event <br/>
                          Use Case 10: Follow feeds of followed users <br/>
                          Use Case 12: Filtering and Sorting <br/> 
-                         Use Case 13: Map View of a list of MOod events  
-                                                                | 
+                         Use Case 13: Map View of a list of MOod events                                            | 
 
 
 ## Use Case 12
@@ -218,11 +217,11 @@
 | Basic Flow           | User Clicks on search icon at top right of feed view. <br/>
                          Application displays sort / filter screen. <br/>
                          User types 'keyword' and hits filter.<br/> 
-                         Application filters the feed to only show MOod events that are 
+                         Application filters the feed to only show MOod events that are  <br/>
                             related to 'keyword' by either the trigger, emotional state, or recent week. <br/>
                          User clicks on search icon again. <br/>
                          Application displays sorted or filter screen. <br/>                                       |
-| Related Artifacts    | Use Case 4: Sort basd on DateTime attribute, filter by trigger, emotional state
+| Related Artifacts    | Use Case 4: Sort basd on DateTime attribute, filter by trigger, emotional state <br/>
                             and most recent week DateTime attribute                                                | 
 
 ## Use Case 13
@@ -237,9 +236,3 @@
 | Basic Flow           | User Clicks on Map View of the current MOod event list  <br/>
                          User sees a Map View, maybe sorted depends on the View
 | Related Artifacts    | Use Case 4: Event Location attribute                                                      | 
-
-
-
-
-
-
