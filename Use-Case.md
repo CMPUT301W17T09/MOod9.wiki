@@ -7,8 +7,8 @@
 | Trigger              | User use the app with or without Internet connection                      | 
 | Pre-condition        | User has app                                                              | 
 | Post-condition       | If OFFLINE, the information are saved to local JSON files, <br/>
-                            then synchronized to database (ElasticSearch) when online. <br/>
-                         If ONLINE, perform the operations as normal <br/>                         | 
+                         then synchronized to database (ElasticSearch) when online. <br/>
+                         If ONLINE, perform the operations as normal                               | 
 | Basic Flow           | User logs in, either OFFLINE or ONLINE. <br/>
                          User can perform any operations on the app. <br/>
                          EXCEPT user cannot register OFFLINE                                       |   
