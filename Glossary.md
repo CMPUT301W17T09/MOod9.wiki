@@ -48,5 +48,6 @@ A listview representation of all moods within a 5km radius of the user's locatio
 https://www.facebook.com/
 https://twitter.com/?lang=en
 
-** Libraries Used **
+**Libraries Used**
+
 [Jest-Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
