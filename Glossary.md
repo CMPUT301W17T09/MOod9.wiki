@@ -51,3 +51,4 @@ https://twitter.com/?lang=en
 **Libraries Used**
 
 [Jest-Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
+[MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
