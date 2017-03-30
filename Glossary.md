@@ -47,9 +47,3 @@ A listview representation of all moods within a 5km radius of the user's locatio
  Being a social media app, MOod9 is similar in functionality to products like Facebook and Twitter. The key difference being an emphasis on moods(emotions) rather than text-based statuses.
 https://www.facebook.com/
 https://twitter.com/?lang=en
-
-## Libraries Used
-
-[Jest-Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
-
-[MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
