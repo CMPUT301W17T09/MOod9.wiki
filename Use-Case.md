@@ -166,3 +166,18 @@
 | Basic Flow           | User Clicks on Map View of the current MOod event list  <br/> User sees a Map View, maybe sorted depends on the View
 | Related Artifacts    | Use Case 4: Event Location attribute                                                      | 
 | Status               | DONE                                                                      |
+
+## Use Case 14
+
+| Use Case Name        |      MOod Stats                                                           |  
+|----------------------|:--------------------------------------------------------------------------|
+| Participating Actors | User                                                                      | 
+| Goal                 | User can view their past MOods in an intuitive charts                     | 
+| Trigger              | User use the app with or without Internet connection                      | 
+| Pre-condition        | User has app                                                              | 
+| Post-condition       | User views the chart populated with their past Moods                      | 
+| Basic Flow           | User logs in, either OFFLINE or ONLINE. User chooses stats page on the side bar   |   
+| Related Artifacts    |                                                                           | 
+| Status               | DONE                                                                      |
+
+
